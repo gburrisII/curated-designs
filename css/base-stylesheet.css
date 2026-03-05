@@ -56,9 +56,3 @@ select {
   -moz-appearance: none; /* For Firefox */
   appearance: none; /* Standard property */
 }
-
-.media-container {
-  display: flex;
-  flex-direction: column;
-  color: #88bac8;
-}

@@ -81,6 +81,12 @@ nav {
   background-position-y: center;
 }
 
+/* -------------------------------------------------- other-container -------------------------------------------------- */
+.media-container {
+  display: flex;
+  flex-direction: column;
+}
+
 /* -------------------------------------------------- text styles & font sizes -------------------------------------------------- */
 /* logo/title */
 #logo {
